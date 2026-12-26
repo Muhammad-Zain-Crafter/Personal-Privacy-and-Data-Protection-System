@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Sample files and results (recreate with: python -m samples.make_samples)
+samples/files/
+
+# Files the app saves, which may come from your own documents
+*_redacted*
+*_cleaned*
+*_decrypted*
+*_report.html
+*.enc
+
+# Activity log, temporary and Word lock files
+activity.log
+.saving-*.tmp
+~$*
+
+# Editors and system
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
